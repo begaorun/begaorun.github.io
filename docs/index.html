@@ -1,631 +1,207 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-rug">
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Orunov Begench | Android Developer</title>
-
-  <!--
-    - favicon
-  -->
+  <title>Orunov Begench | Senior Android Developer</title>
+  <meta name="description" content="Orunov Begench, senior Android developer in Ashgabat. Belet, Turkmenistan Railways, Sowgatlar, Gurhan Kitap and more.">
+  <meta name="theme-color" content="#edf0f1">
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..700&family=Handjet:ELGR,ELSH,wght@1..2,0..16,100..900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&text=%C4%9E%C4%9F&display=swap">
+  <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/bega.jpeg" alt="Orunov Begench" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Orunov Begench">Orunov Begench</h1>
-
-          <p class="title" data-i18n="role">Senior Android Developer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span data-i18n="show_contacts">Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="email">Email</p>
-
-              <a href="mailto:korgbega.00@gmail.com" class="contact-link">korgbega.00@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="phone">Phone</p>
-
-              <a href="tel:+99362787618" class="contact-link">(+993) 62787618</a>
-              <a href="tel:+905523671757" class="contact-link">(+90) 552 367 1757</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="birthday">Birthday</p>
-
-              <time datetime="2000-10-12">October 12, 2000</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="location">Location</p>
-
-              <address>Ashgabat, Turkmenistan</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://t.me/begaorun" target="_blank" rel="noopener noreferrer" class="social-link">
-              <ion-icon name="paper-plane-outline"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.instagram.com/begench_orunov/" target="_blank" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://github.com/begaorun" target="_blank" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://wa.me/99362787618" target="_blank" class="social-link">
-              <ion-icon name="logo-whatsapp"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link active" data-nav-link data-nav-page="about" data-i18n="nav_about">About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-nav-page="resume" data-i18n="nav_resume">Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-nav-page="portfolio" data-i18n="nav_portfolio">Portfolio</button>
-          </li>
-          <li class="navbar-item lang-switcher">
-            <button class="lang-btn active" data-lang-btn data-lang="en">EN</button>
-            <button class="lang-btn" data-lang-btn data-lang="ru">RU</button>
-            <button class="lang-btn" data-lang-btn data-lang="tr">TR</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="about_title">About Me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            <span data-i18n="about_p1">Senior Android Developer with 6+ years of production experience building and scaling reliable mobile products.</span>
-          </p>
-          <p>
-            <span data-i18n="about_p2">I specialize in Kotlin, MVVM and Clean Architecture to deliver maintainable code, stable releases, and faster feature delivery.</span>
-          </p>
-          <p>
-            <span data-i18n="about_p3">I focus on performance optimization, API efficiency, and strong cross-functional teamwork to turn product goals into measurable business impact.</span>
-          </p>
-        </section>
-
-        <section class="about-text">
-          <p><strong data-i18n="languages_title">Languages</strong></p>
-          <p data-i18n="lang_tk">Turkmen — Native</p>
-          <p data-i18n="lang_ru">Russian — Advanced</p>
-          <p data-i18n="lang_en">English — Basic</p>
-          <p data-i18n="lang_tr">Turkish — Basic</p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title" data-i18n="what_doing">What I'm Doing</h3>
-
-          <ul class="service-list">
-
-            
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title" data-i18n="service_mobile_apps">Mobile apps</h4>
-
-                <p class="service-item-text">
-                  <span data-i18n="service_mobile_apps_text">Professional development of applications for Android.</span>
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-           
-          </section>
-
-        </div>
-
-
-        <!--
-          - clients
-        -->
-
-        <section class="clients">
-
-          
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="resume_title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3" data-i18n="education_title">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Turkmen State Institute of Economics and Management</h4>
-
-              <span>2018-2023</span>
-
-              <p class="timeline-text">
-                Studied programming, software fundamentals, and project management.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">2nd Specialized school, Farap, Lebap, Turkmenistan</h4>
-
-              <span>2007 — 2018</span>
-
-              <p class="timeline-text">
-                Advanced study of English, Russian, computer science, and mathematics.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3" data-i18n="experience_title">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Salam HJ, Android Developer, Team Lead</h4>
-
-              <span>12.10.2020 — 05.03.2022</span>
-
-              <ul class="experience-list">
-                <li class="timeline-text">Led Android development for multiple production apps, managing planning, architecture, and delivery.</li>
-                <li class="timeline-text">Introduced Clean Architecture and dependency injection with Hilt/Dagger, improving maintainability across teams.</li>
-                <li class="timeline-text">Improved app performance through profiling and optimization, resulting in smoother startup and screen transitions.</li>
-                <li class="timeline-text">Mentored junior developers, conducted code reviews, and established engineering standards for consistent quality.</li>
-                <li class="timeline-text">Integrated REST APIs using Retrofit and structured async flows with Coroutines for resilient data handling.</li>
-              </ul>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Turkmenportal, Android Developer</h4>
-
-              <span>15.03.2022 — 14.10.2022</span>
-
-              <ul class="experience-list">
-                <li class="timeline-text">Built news and media features with Kotlin, Retrofit, and Room, increasing content load reliability.</li>
-                <li class="timeline-text">Refactored legacy screens into MVVM architecture, improving code readability and reducing regression bugs.</li>
-                <li class="timeline-text">Integrated Firebase analytics and crash monitoring, enabling faster release feedback loops.</li>
-                <li class="timeline-text">Worked in Agile sprints with designers and product managers to deliver user-facing features on schedule.</li>
-              </ul>
-
-            </li>
-
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Milli Goshant, Android Developer</h4>
-
-              <span>14.10.2022 — 01.03.2023</span>
-
-              <ul class="experience-list">
-                <li class="timeline-text">Developed and shipped core app modules in Kotlin with MVVM and Clean Architecture for a high-traffic production app.</li>
-                <li class="timeline-text">Optimized network and caching layers with Retrofit, Coroutines, and Flow, reducing API response handling time.</li>
-                <li class="timeline-text">Implemented modular UI components and reusable domain layers, improving scalability and release speed.</li>
-                <li class="timeline-text">Collaborated with backend and QA teams to resolve production issues quickly and improve app stability.</li>
-              </ul>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Jan Technology, Android Developer</h4>
-
-              <span>01.04.2023 — Present</span>
-
-              <ul class="experience-list">
-                <li class="timeline-text">Developed Android features in Java/Kotlin and contributed to end-to-end product releases.</li>
-                <li class="timeline-text">Implemented local persistence with SQLite/Room and improved offline behavior for key user flows.</li>
-                <li class="timeline-text">Built reusable networking layers with Retrofit, reducing duplicate code and speeding up implementation.</li>
-                <li class="timeline-text">Partnered with QA to resolve defects and improve release confidence in production environments.</li>
-              </ul>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title" data-i18n="skills_title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Android Development</h5>
-                <data value="99.9">99.9%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 99.9%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-        <section class="tech-stack">
-          <h3 class="h3 tech-stack-title" data-i18n="tech_stack_title">Tech Stack</h3>
-          <div class="tech-stack-grid">
-            <span class="tech-badge">Kotlin</span>
-            <span class="tech-badge">Java</span>
-            <span class="tech-badge">MVVM</span>
-            <span class="tech-badge">MVI</span>
-            <span class="tech-badge">Clean Architecture</span>
-            <span class="tech-badge">Coroutines</span>
-            <span class="tech-badge">Flow</span>
-            <span class="tech-badge">Retrofit</span>
-            <span class="tech-badge">Ktor</span>
-            <span class="tech-badge">Room</span>
-            <span class="tech-badge">SQLite</span>
-            <span class="tech-badge">Hilt</span>
-            <span class="tech-badge">Dagger</span>
-            <span class="tech-badge">Firebase</span>
-            <span class="tech-badge">Git</span>
-          </div>
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="portfolio_title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <h3 class="h3" data-i18n="applications_title">Applications</h3>
-
-          <div class="">
-            <button class="" data-select>
-            </button>
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item active" data-filter-item data-category="applications">
-              <a href="https://play.google.com/store/apps/details?id=com.salamnews_update&hl=ru&gl=US">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="https://play-lh.googleusercontent.com/maVZ2lDl6zsP4THFbSFfxNbaryqGFOYhV10w4reYUufMGsvpLIOoWR6NYIN2qQ73AdU=w240-h480-rw" alt="SalamNews" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Salam News</h3>
-
-                <p class="project-category" data-i18n="applications">Applications</p>
-                <p class="project-description" data-i18n="project_salam_desc">A fast and reliable mobile news platform with categorized feeds and real-time content updates.</p>
-                <p class="project-tech">Kotlin • MVVM • Retrofit • Firebase</p>
-                <span class="project-cta" data-i18n="view_play_store">View on Play Store</span>
-
-              </a>
-            </li>
-
-            <li class="project-item active" data-filter-item data-category="applications">
-              <a href="https://play.google.com/store/apps/details?id=tm.railway.turkmenistanrailways&hl=ru&gl=US">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="https://play-lh.googleusercontent.com/nYnp9_rwnmm1H0wOW_22shYynifBj19IrHFRjghAgeqb1exMzMsgV_6djvGJUlxuyoE7=w240-h480-rw" alt="Turkmenistan Railways" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Turkmenistan Railways</h3>
-
-                <p class="project-category" data-i18n="applications">Applications</p>
-                <p class="project-description" data-i18n="project_railways_desc">Official railway app for schedules, route planning, and easier passenger trip management.</p>
-                <p class="project-tech">Kotlin • Clean Architecture • Retrofit • Room</p>
-                <span class="project-cta" data-i18n="view_play_store">View on Play Store</span>
-
-              </a>
-            </li>
-
-            <li class="project-item active" data-filter-item data-category="applications">
-              <a href="https://play.google.com/store/apps/details?id=tm.belet.films&hl=ru" target="_blank" rel="noopener noreferrer">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="https://play-lh.googleusercontent.com/3mMiLrIIs3fmy648LWBAMrqRn_7czhknMkn0rzysZy12SPu3tadWVz-uWFh8qA5H9tk=w480-h960-rw" alt="Belet" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Belet</h3>
-
-                <p class="project-category" data-i18n="applications">Applications</p>
-                <p class="project-description" data-i18n="project_belet_desc">A streaming app for movies, series, cartoons, and live sports with smooth playback and personalized content.</p>
-                <p class="project-tech">Kotlin • MVVM • Retrofit • Firebase</p>
-                <span class="project-cta" data-i18n="view_play_store">View on Play Store</span>
-
-              </a>
-            </li>
-
-            <li class="project-item active" data-filter-item data-category="applications">
-              <a href="https://play.google.com/store/apps/details?id=com.yunus.market&hl=ru" target="_blank" rel="noopener noreferrer">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="https://play-lh.googleusercontent.com/hobvfHcsKxwtpJ6XtdqqrUouyOTx8XlvLWihLk9C4UVvaValOnOFbmNQhdfpnHKCQKfvx5zWh1LHhJIUhauJQ48=w480-h960-rw" alt="Yunus Market" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Ýunus market</h3>
-
-                <p class="project-category" data-i18n="applications">Applications</p>
-                <p class="project-description" data-i18n="project_yunus_desc">An online grocery app with fast ordering, smart catalog search, and convenient home delivery flows.</p>
-                <p class="project-tech">Kotlin • Clean Architecture • Retrofit • Room</p>
-                <span class="project-cta" data-i18n="view_play_store">View on Play Store</span>
-
-              </a>
-            </li>
-
-            
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
+  <header class="bar">
+    <a class="me" href="#top">Orunov Begench</a>
+    <nav>
+      <a href="#apps" data-i18n="nav_apps">Apps</a>
+      <a href="#experience" data-i18n="nav_experience">Experience</a>
+      <a href="#about" class="wide" data-i18n="nav_about">About</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-label="English">EN</button>
+      <button type="button" data-lang="ru" aria-label="Русский">RU</button>
+      <button type="button" data-lang="tr" aria-label="Türkçe">TR</button>
     </div>
+  </header>
+
+  <main id="top">
+
+    <section class="stage">
+      <div class="view">
+        <div class="hero">
+          <h1>Orunov Begench</h1>
+          <div class="hero-copy">
+            <p data-i18n="role">Senior Android developer in Ashgabat</p>
+            <div class="actions">
+              <a class="button" href="#apps" data-i18n="see_apps">See the apps</a>
+              <a class="button quiet" href="https://t.me/begaorun" target="_blank" rel="noopener" data-i18n="write_me">Message me on Telegram</a>
+            </div>
+          </div>
+        </div>
+        <canvas class="rug" id="hero-rug" aria-hidden="true"></canvas>
+        <div class="under">
+          <p class="claim" data-i18n="claim">I build Android apps that people in Turkmenistan use to watch <a class="films" href="#belet">films</a>, buy <a class="trains" href="#railways">train tickets</a>, send <a class="gift" href="#sowgatlar">gifts</a> and read <a class="book" href="#own">the Quran</a>.</p>
+          <p class="aside" data-i18n="aside">The carpet is Turkmen too. It is made of knots the way a screen is made of pixels. Run your hand over it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="belet" id="apps">
+      <div class="belet-top" id="belet">
+        <div class="belet-copy">
+          <h2>Belet</h2>
+          <p class="lead" data-i18n="belet_text">Films, series, cartoons, music and live sport in one streaming app.</p>
+          <p data-i18n="belet_fact">More than a million installs on Google Play.</p>
+          <p class="tech">Kotlin, MVVM, Retrofit, Firebase</p>
+          <a class="button" href="https://play.google.com/store/apps/details?id=tm.belet.films" target="_blank" rel="noopener" data-i18n="on_play">Open in Google Play</a>
+        </div>
+        <div class="screen live" style="--l:9;--r:100;--t:33.2;--b:67.2"><img src="https://play-lh.googleusercontent.com/Fr_g4tlk079JAKP88HR3YPoLqWvFQMEUK3qUuKWSTWcWZWHUKMIqoADTCEY1UQ2yR_jX9IUJrQ0r6wERwxkSuLQ=w1100-h2400" width="1106" height="2400" alt="Belet live football broadcast" loading="lazy"></div>
+      </div>
+      <div class="belet-row"><div class="screen a" style="--l:14.6;--r:85.8;--t:22.1;--b:92"><img src="https://play-lh.googleusercontent.com/fH04PUUtrAXsnha3wbc2GEIq4X1G6l7O2733kENo4tlU__ZZl0XeZ_aeKYZ2FtAEq4E1OU9gYiIXb3SxwCgQ=w1100-h2400" width="1106" height="2400" alt="Belet film page: Domrul, with play and download buttons" loading="lazy"></div><div class="screen b" style="--l:14.6;--r:85.8;--t:22.1;--b:92"><img src="https://play-lh.googleusercontent.com/7rMzUPsQgb-hsTCioL4hW4skKeRsFWY4tKtiQGm22fjmAAcHAeR7xVKANGNCbXI3GWF6-EFglobbEQylLTaHOg=w1100-h2400" width="1106" height="2400" alt="Belet music tab with Turkmen singers" loading="lazy"></div><div class="screen c" style="--l:14.6;--r:85.8;--t:22.1;--b:92"><img src="https://play-lh.googleusercontent.com/05g6oEpsXbRaLVm23TblDCovYOgSPMjS09YBvBp4bycZM0gXBGwwXktzmt3VE9EEcc5MUv8GgaDWcKZk-j7l=w1100-h2400" width="1106" height="2400" alt="Belet kids mode with a children’s show" loading="lazy"></div></div>
+    </section>
+
+    <section class="railways" id="railways">
+      <div class="railways-copy">
+        <h2>Turkmenistan Railways</h2>
+        <div>
+          <p class="lead" data-i18n="rail_text">The country’s official app for train tickets. You pick a route, choose a seat and pay, all from the phone.</p>
+          <p data-i18n="rail_fact">More than 100,000 installs on Google Play.</p>
+          <p class="tech">Kotlin, Clean Architecture, Retrofit, Room</p>
+          <a class="button" href="https://play.google.com/store/apps/details?id=tm.railway.turkmenistanrailways" target="_blank" rel="noopener" data-i18n="on_play">Open in Google Play</a>
+        </div>
+      </div>
+      <ol class="route"><li><div class="screen " style="--l:23.5;--r:76.6;--t:26.1;--b:80.3"><img src="https://play-lh.googleusercontent.com/Vbcggc98-yzpmQcVUITfnftw5whFuSyxheCVXa8BfOfKCWgAEmWAykLKWZXbXeQZ_mthQ4qdJ-od-vZ8OkefB6E=w1080-h2280" width="1080" height="2280" alt="Search form: from, to, date and passengers" loading="lazy"></div><p data-i18n="rail_route">Route</p></li><li><div class="screen " style="--l:23.5;--r:76.2;--t:27.6;--b:78.7"><img src="https://play-lh.googleusercontent.com/vZVq-8CJCKzffrzDPhl9GNBPlL-SU8rpggNjUHc3rw3imd5aRQZY01iQdYXkHmMUdEAp2iWl9un-gihf14fJrg=w1080-h2280" width="1080" height="2280" alt="Seat map of a train car" loading="lazy"></div><p data-i18n="rail_seat">Seat</p></li><li><div class="screen " style="--l:23.6;--r:75.9;--t:25.5;--b:78.2"><img src="https://play-lh.googleusercontent.com/za9KcgbZCrTAH8ObtdWE1bZzMrKVOapF4qiO2vSAZ327LOnSXWT23yaaGzxT3W4RxzfWJZcxHmymfVLilFOpEA=w1080-h2280" width="1080" height="2280" alt="Paid ticket with the price breakdown" loading="lazy"></div><p data-i18n="rail_ticket">Ticket</p></li></ol>
+    </section>
+
+    <section class="gifts" id="sowgatlar">
+      <h2>Sowgatlar</h2>
+      <div class="gifts-row">
+        <div class="gifts-copy">
+          <p class="lead" data-i18n="gifts_text">A gift shop with delivery. You choose a present, add a note, hide the price, and the courier takes it to their door.</p>
+          <p data-i18n="gifts_fact">More than 50,000 installs on Google Play.</p>
+          <a class="button quiet" href="https://play.google.com/store/apps/details?id=com.sowgatlar.app" target="_blank" rel="noopener" data-i18n="on_play">Open in Google Play</a>
+        </div>
+        <div class="screen back"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbIqHjrs5XQaSjgdWgy5QfxnSCxUDXxIA_mzssf_-TnZ_Mi2eenFO3XxAEJPpW1i_G9tuWBOYHFFZKUpm8yEBelYqKhRes=w1080-h1920" width="1080" height="1920" alt="Tracking an order: the parcel is on the way with a courier" loading="lazy"></div>
+        <div class="screen front"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYwBNX_MqFpuAZQXfCyzgHe_hP2bFhxBuLjRm9NfCfHOdW56R2Ei3H0Yg4RlmR57ZXh7O7HiV4DbfpwR-rl5WGxVe-YU6dt=w1080-h1920" width="1080" height="1920" alt="Checkout with the order marked as a gift and a note for the recipient" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="own" id="own">
+      <div class="own-copy">
+        <h2 data-i18n="own_title">My own apps</h2>
+        <p data-i18n="own_text">Small, useful apps I publish myself as <a href="https://play.google.com/store/apps/dev?id=6445267541927007326" target="_blank" rel="noopener">Orun Dev</a>: one for reading the Quran, one for quitting smoking.</p>
+      </div>
+      <ul class="posters">
+        <li>
+          <a href="https://play.google.com/store/apps/details?id=orun.dev.gurhankitap" target="_blank" rel="noopener">
+            <span class="shots">
+              <img src="https://play-lh.googleusercontent.com/F6_zAR0YzaT_eOT1cGQi3PQTBexLd5F997T1xpcVA80jeQDu3JrCOMvJFfXUT4s-P5J-xKRViR2UbqUKSV_1=w1080-h1920" width="1080" height="1920" alt="Gurhan Kitap home screen" loading="lazy">
+              <img src="https://play-lh.googleusercontent.com/Sabz58VXsAAMdT7Ph882x6ZpGhDV6tj9hKFNCtKEUgGEmA_oVMIXv8igoHcceVHyJsChnELH-RGjg7PHpf19=w1080-h1920" width="1080" height="1920" alt="Search inside Gurhan Kitap" loading="lazy">
+            </span>
+            <h3>Gurhan Kitap</h3>
+            <p data-i18n="own_gurhan">The full Quran in Turkmen and Turkish, with search, bookmarks and offline reading.</p>
+            <span class="go" data-i18n="on_play">Open in Google Play</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://play.google.com/store/apps/details?id=orun.dev.stopsmoke" target="_blank" rel="noopener">
+            <span class="shots">
+              <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbwgnfUXxakpHVdUqnXZRM_RS9OeY4H8TRV9on5x6xLG0Wr62YCRw5V2Yx3LcXXRWOdccgrDTMlhDuIUIYUgl11RYWDULtY=w1080-h1920" width="1080" height="1920" alt="Quit or Die counter: 23 days without smoking" loading="lazy">
+              <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZ7MZS0_qbOLXcEjR29tfvokqB1PNDScL1_60h-lF2ZpuuwqIkQo-g3pJSaCUmLdUXs0ppjtWu1xI_5rbyQAMqYyp19p0I=w1080-h1920" width="1080" height="1920" alt="Five-minute pause timer in Quit or Die" loading="lazy">
+            </span>
+            <h3>Quit or Die</h3>
+            <p data-i18n="own_quit">Counts days without cigarettes and holds you through a five-minute pause when the craving hits.</p>
+            <span class="go" data-i18n="on_play">Open in Google Play</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="years" id="experience">
+      <h2 data-i18n="years_title">Six years, four teams</h2>
+      <div class="strip">
+        <canvas id="years-rug" aria-hidden="true"></canvas>
+        <div class="ticks" aria-hidden="true"></div>
+      </div>
+      <ol class="jobs" reversed>
+        <li data-job="jan">
+          <h3>Jan Technology</h3>
+          <p class="when"><span data-i18n="job_role_dev">Android developer</span><br><span data-i18n="jan_when">April 2023 to now</span></p>
+          <p data-i18n="jan_text">Kotlin and Java features from first commit to release. I moved local storage to SQLite and Room so key flows hold up offline, and built reusable Retrofit layers that cut duplicate code.</p>
+        </li>
+        <li data-job="milli">
+          <h3>Milli Goshant</h3>
+          <p class="when"><span data-i18n="job_role_dev">Android developer</span><br><span data-i18n="milli_when">October 2022 to March 2023</span></p>
+          <p data-i18n="milli_text">Core modules for a high-traffic app, on MVVM and Clean Architecture. I reworked networking and caching with Retrofit, Coroutines and Flow, and closed production issues with the backend and QA teams.</p>
+        </li>
+        <li data-job="portal">
+          <h3>Turkmenportal</h3>
+          <p class="when"><span data-i18n="job_role_dev">Android developer</span><br><span data-i18n="portal_when">March to October 2022</span></p>
+          <p data-i18n="portal_text">News and media features with Retrofit and Room. I moved legacy screens to MVVM and connected Firebase analytics and crash reports.</p>
+        </li>
+        <li data-job="salam">
+          <h3>Salam HJ</h3>
+          <p class="when"><span data-i18n="job_role_lead">Android developer, team lead</span><br><span data-i18n="salam_when">October 2020 to March 2022</span></p>
+          <p data-i18n="salam_text">Led Android across several production apps: planning, architecture, delivery. I brought in Clean Architecture with Hilt and Dagger, sped up startup through profiling, and mentored junior developers.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="stack">
+      <h2 data-i18n="stack_title">What I build with</h2>
+      <dl>
+        <div><dt data-i18n="stack_lang">Language</dt><dd>Kotlin, Java</dd></div>
+        <div><dt data-i18n="stack_arch">Architecture</dt><dd>Clean Architecture, MVVM, MVI</dd></div>
+        <div><dt data-i18n="stack_async">Async work</dt><dd>Coroutines, Flow</dd></div>
+        <div><dt data-i18n="stack_net">Network</dt><dd>Retrofit, Ktor</dd></div>
+        <div><dt data-i18n="stack_data">Storage</dt><dd>Room, SQLite</dd></div>
+        <div><dt data-i18n="stack_wire">Injection</dt><dd>Hilt, Dagger</dd></div>
+        <div><dt data-i18n="stack_tools">Tools</dt><dd>Firebase, Git</dd></div>
+      </dl>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-copy">
+        <h2 data-i18n="about_title">I like working in a team</h2>
+        <p class="lead" data-i18n="about_text">I fit in quickly with designers, backend and QA. I mentor junior developers, review code, and stay with a release until it is out and stable.</p>
+        <dl>
+          <div><dt data-i18n="edu_title">Education</dt><dd data-i18n="edu_text">Turkmen State Institute of Economics and Management, 2018 to 2023. Programming, software fundamentals, project management.<br>2nd Specialized School, Farap, 2007 to 2018.</dd></div>
+          <div><dt data-i18n="lang_title">Languages</dt><dd data-i18n="lang_text">Turkmen is my first language. Russian advanced, English and Turkish basic.</dd></div>
+          <div><dt data-i18n="born_title">Born</dt><dd data-i18n="born_text">12 October 2000</dd></div>
+        </dl>
+      </div>
+      <img src="./assets/images/begench.jpg" width="1440" height="1440" alt="Portrait of Begench in a dark blue sweater, arms crossed" loading="lazy">
+    </section>
+
+    <section class="contact" id="contact">
+      <canvas id="salam-rug" aria-hidden="true"></canvas>
+      <div class="contact-copy">
+        <h2 data-i18n="contact_title">“Salam” is hello in Turkmen. Say it back.</h2>
+        <ul class="reach">
+          <li><a href="https://t.me/begaorun" target="_blank" rel="noopener"><span>Telegram</span> @begaorun</a></li>
+          <li><a href="https://wa.me/99362787618" target="_blank" rel="noopener"><span>WhatsApp</span> +993 62 78 76 18</a></li>
+          <li><a href="mailto:korgbega.00@gmail.com"><span data-i18n="email">Email</span> korgbega.00@gmail.com</a></li>
+        </ul>
+        <ul class="links">
+          <li><a href="https://github.com/begaorun" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.instagram.com/begench_orunov/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://play.google.com/store/apps/dev?id=6445267541927007326" target="_blank" rel="noopener">Google Play</a></li>
+        </ul>
+      </div>
+    </section>
 
   </main>
 
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
+  <script src="./assets/js/rug.js"></script>
   <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 
 </body>
 
